@@ -113,7 +113,7 @@ export default function Home() {
                 marginBottom: "28px",
                 fontSize: "12px",
                 fontWeight: 600,
-                color: "var(--accent-purple)",
+                color: "var(--accent-blue)",
               }}
             >
               <Zap size={12} />
@@ -173,7 +173,7 @@ export default function Home() {
                   key={text}
                   style={{ display: "flex", alignItems: "center", gap: "6px" }}
                 >
-                  <Icon size={13} style={{ color: "var(--accent-purple)" }} />
+                  <Icon size={13} style={{ color: "var(--accent-blue)" }} />
                   <span>{text}</span>
                 </div>
               ))}
@@ -247,10 +247,10 @@ export default function Home() {
                 borderRadius: "99px",
                 background: "var(--gradient-brand-subtle)",
                 border: "1px solid var(--border-glow)",
-                color: "var(--accent-purple)",
+                color: "var(--accent-blue)",
               }}
             >
-              <div className="spinner" style={{ borderTopColor: "var(--accent-purple)", borderColor: "rgba(139,92,246,0.2)" }} />
+              <div className="spinner" style={{ borderTopColor: "var(--accent-blue)", borderColor: "rgba(10,132,255,0.2)" }} />
               Gemini is reading your content and crafting your posts…
             </div>
           </div>
@@ -381,7 +381,7 @@ export default function Home() {
                       style={{
                         fontSize: "11px",
                         fontWeight: 700,
-                        color: "var(--accent-purple)",
+                        color: "var(--accent-blue)",
                         letterSpacing: "1px",
                         marginBottom: "8px",
                       }}

@@ -63,7 +63,7 @@ export default function TranscriptInput({
             color: "var(--text-primary)",
           }}
         >
-          <FileText size={15} style={{ color: "var(--accent-purple)" }} />
+          <FileText size={15} style={{ color: "var(--accent-blue)" }} />
           Your Content
         </label>
 
